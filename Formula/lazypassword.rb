@@ -11,7 +11,7 @@ class Lazypassword < Formula
   on_macos do
     on_intel do
       url "https://github.com/ToEzBit/lazypassword/releases/download/v0.1.0/lazypassword_darwin_amd64.tar.gz"
-      sha256 "871388622e6e1fe090533945f81044609c68304a0cd22a4aa2fd890ec27b951f"
+      sha256 "a5a8bf041b890d3e783a6cf8e813b97de4bfabd9495eb1a1355d1c1e7511dc3d"
 
       def install
         bin.install "lazypassword"
@@ -19,7 +19,7 @@ class Lazypassword < Formula
     end
     on_arm do
       url "https://github.com/ToEzBit/lazypassword/releases/download/v0.1.0/lazypassword_darwin_arm64.tar.gz"
-      sha256 "8dd9d750cd5ac06e3a7f0a8071125fb5dce64b1529598d94feccff7493d231db"
+      sha256 "1eb4354f4eba2eed69f2f06546b6a1fbe8e17fd96bb688c157321a5e868fd053"
 
       def install
         bin.install "lazypassword"
@@ -31,7 +31,7 @@ class Lazypassword < Formula
     on_intel do
       if Hardware::CPU.is_64_bit?
         url "https://github.com/ToEzBit/lazypassword/releases/download/v0.1.0/lazypassword_linux_amd64.tar.gz"
-        sha256 "8aeda42514bb4c8dc269798d7bc74caae59dd853c147c83ba6d77a9b8f0d2957"
+        sha256 "c9f6afa3ed7a469ebc35eb3263b7dd386164c44bae4a04960aae94508d8a545e"
 
         def install
           bin.install "lazypassword"
@@ -41,7 +41,7 @@ class Lazypassword < Formula
     on_arm do
       if Hardware::CPU.is_64_bit?
         url "https://github.com/ToEzBit/lazypassword/releases/download/v0.1.0/lazypassword_linux_arm64.tar.gz"
-        sha256 "2460026241d088a9821256cd92f72c9445a38cf67e52a769e6ed48fab75fb2d6"
+        sha256 "ddade71d330a03a8f1a2f4b4fede891d06635aea4363cf2a411eae13c915fb5c"
 
         def install
           bin.install "lazypassword"

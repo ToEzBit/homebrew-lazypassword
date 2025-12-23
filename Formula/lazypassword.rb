@@ -5,21 +5,21 @@
 class Lazypassword < Formula
   desc "Password management tool for lazy people"
   homepage "https://github.com/ToEzBit/lazypassword"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/ToEzBit/lazypassword/releases/download/v0.1.0/lazypassword_darwin_amd64.tar.gz"
-      sha256 "a5a8bf041b890d3e783a6cf8e813b97de4bfabd9495eb1a1355d1c1e7511dc3d"
+      url "https://github.com/ToEzBit/lazypassword/releases/download/v0.1.1/lazypassword_darwin_amd64.tar.gz"
+      sha256 "793a7a926330e5399c49998c084e368cb8b69d1f65e25c74d0f52cfbc2e37340"
 
       def install
         bin.install "lazypassword"
       end
     end
     on_arm do
-      url "https://github.com/ToEzBit/lazypassword/releases/download/v0.1.0/lazypassword_darwin_arm64.tar.gz"
-      sha256 "1eb4354f4eba2eed69f2f06546b6a1fbe8e17fd96bb688c157321a5e868fd053"
+      url "https://github.com/ToEzBit/lazypassword/releases/download/v0.1.1/lazypassword_darwin_arm64.tar.gz"
+      sha256 "018c8e35e116900d4b4ed609bce5c29a4a9b11b529a652610008349c22742510"
 
       def install
         bin.install "lazypassword"
@@ -30,8 +30,8 @@ class Lazypassword < Formula
   on_linux do
     on_intel do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/ToEzBit/lazypassword/releases/download/v0.1.0/lazypassword_linux_amd64.tar.gz"
-        sha256 "c9f6afa3ed7a469ebc35eb3263b7dd386164c44bae4a04960aae94508d8a545e"
+        url "https://github.com/ToEzBit/lazypassword/releases/download/v0.1.1/lazypassword_linux_amd64.tar.gz"
+        sha256 "9937adce22a1feab1f8a800713ee3879ff4879a4b325054a2235d19a44a0f9cb"
 
         def install
           bin.install "lazypassword"
@@ -40,8 +40,8 @@ class Lazypassword < Formula
     end
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/ToEzBit/lazypassword/releases/download/v0.1.0/lazypassword_linux_arm64.tar.gz"
-        sha256 "ddade71d330a03a8f1a2f4b4fede891d06635aea4363cf2a411eae13c915fb5c"
+        url "https://github.com/ToEzBit/lazypassword/releases/download/v0.1.1/lazypassword_linux_arm64.tar.gz"
+        sha256 "d4cdf173c3c6e6d47bd91453daca21f6594e2ec80e8992e6834ec80ac3e12ca7"
 
         def install
           bin.install "lazypassword"
